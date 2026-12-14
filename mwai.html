@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#080d1d"><title>MWAI Dessert Lounge | Blue Bandana Branding</title><meta name="description" content="The story of MWAI Dessert Lounge: founder-led storytelling that introduced Rajkot to a new dessert experience, lifted first-month sales by 30%, and built the founder's personal brand."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"><style>
+
+:root{color-scheme:dark;--ink:#080d1d;--paper:#f2f0e9;--muted:#a6aec4;--blue:#5472ff;--gold:#e8bd72;--line:rgba(242,240,233,.16);--display:'Space Grotesk',sans-serif;--body:'DM Sans',sans-serif;--mono:'DM Mono',monospace}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{background:var(--ink);color:var(--paper);font-family:var(--body);overflow-x:hidden}
+a{color:inherit}.shell{width:min(1180px,calc(100% - 48px));margin:auto}
+.topbar{height:88px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.brand{display:block;width:145px}.brand img{width:100%;height:auto;display:block}.back{font:11px var(--mono);letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--muted);transition:color .2s}.back:hover{color:var(--paper)}
+.hero{min-height:690px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:40px;padding:90px 0 100px;position:relative}
+.eyebrow{font:11px var(--mono);letter-spacing:.17em;text-transform:uppercase;color:var(--gold)}
+h1{font:600 clamp(4rem,9vw,8.5rem)/.88 var(--display);letter-spacing:-.085em;margin:26px 0 30px}
+h1 span{color:var(--blue)}.intro{font-size:clamp(16px,1.5vw,19px);line-height:1.65;color:var(--muted);max-width:520px}
+.hero-mark{min-height:380px;display:grid;place-items:center;position:relative;border:1px solid var(--line);background:radial-gradient(circle at 50% 50%,rgba(84,114,255,.17),transparent 68%)}
+.hero-mark:before,.hero-mark:after{content:"";position:absolute;border:1px solid rgba(242,240,233,.11);border-radius:50%;width:75%;aspect-ratio:1}.hero-mark:after{width:58%}
+.hero-mark img{position:relative;z-index:1;width:78%;max-height:290px;object-fit:contain;filter:invert(1);opacity:.94}
+.hero-index{position:absolute;left:22px;bottom:20px;color:var(--muted);font:10px var(--mono);letter-spacing:.12em}
+.results{background:var(--blue);color:#fff;padding:45px 0}
+.result-grid{display:grid;grid-template-columns:1fr 2fr;align-items:center;gap:36px}
+.result-number{font:600 clamp(5rem,12vw,10rem)/.85 var(--display);letter-spacing:-.09em}
+.result-label{font:600 clamp(20px,3vw,32px)/1.1 var(--display);letter-spacing:-.04em;max-width:490px}
+.result-note{font:11px var(--mono);text-transform:uppercase;letter-spacing:.14em;opacity:.75;margin-top:14px}
+.section{padding:110px 0;border-bottom:1px solid var(--line)}
+.section-head{display:flex;justify-content:space-between;gap:35px;align-items:end;margin-bottom:55px}
+h2{font:600 clamp(2.7rem,6vw,5.4rem)/.95 var(--display);letter-spacing:-.075em;margin-top:20px}
+.section-copy{max-width:400px;color:var(--muted);line-height:1.7;font-size:15px}
+.scope-grid{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line)}
+.scope-card{padding:32px;min-height:240px;border-right:1px solid var(--line)}.scope-card:last-child{border:0}
+.scope-num{font:11px var(--mono);color:var(--gold)}.scope-card h3{font:600 25px var(--display);letter-spacing:-.05em;margin:42px 0 12px}.scope-card p{font-size:14px;line-height:1.65;color:var(--muted)}
+.interior-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
+.interior-tile{min-height:175px;padding:22px;display:flex;align-items:end;background:linear-gradient(145deg,rgba(84,114,255,.25),rgba(255,255,255,.025));border:1px solid var(--line)}
+.interior-tile span{font:12px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--paper)}
+.reels-section{padding:110px 0 120px}
+.reels-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.reel-card{min-width:0;border:1px solid var(--line);background:rgba(255,255,255,.025);overflow:hidden;transition:transform .25s,border-color .25s}
+.reel-card:hover{transform:translateY(-5px);border-color:rgba(232,189,114,.65)}
+.reel-cover{position:relative;aspect-ratio:9/16;background:linear-gradient(160deg,#1a2a62,#0b1228 65%,#25376d);overflow:hidden;display:flex;align-items:center;justify-content:center}
+.reel-cover:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 35%,rgba(84,114,255,.4),transparent 60%)}
+.reel-embed{position:absolute;inset:0;width:100%;height:100%;display:flex;justify-content:center;overflow:hidden}
+.reel-embed blockquote.instagram-media{background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;margin:0!important;max-width:100%!important;min-width:0!important;width:100%!important;min-height:100%!important}
+.reel-fallback{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:20px;pointer-events:none}
+.reel-fallback .play{align-self:center;margin:auto;width:52px;height:52px;border:1px solid rgba(255,255,255,.65);border-radius:50%;display:grid;place-items:center;font-size:20px;padding-left:3px;background:rgba(8,13,29,.25);backdrop-filter:blur(8px)}
+.reel-fallback .reel-tag{font:10px var(--mono);letter-spacing:.15em;color:rgba(255,255,255,.7)}
+.reel-meta{display:flex;justify-content:space-between;align-items:center;padding:16px 17px;font:11px var(--mono);letter-spacing:.1em;text-transform:uppercase}
+.reel-meta span:last-child{color:var(--gold);font-size:17px}
+.endnote{padding:42px 0 80px;display:flex;justify-content:space-between;align-items:center;gap:24px}
+.endnote p{color:var(--muted);font-size:14px}.endnote a{font:11px var(--mono);text-transform:uppercase;letter-spacing:.12em;text-decoration:none;color:var(--gold)}
+@media(max-width:850px){.hero{grid-template-columns:1fr;padding:72px 0;min-height:0}.hero-mark{min-height:320px}.result-grid{grid-template-columns:1fr;gap:22px}.scope-grid{grid-template-columns:1fr}.scope-card{min-height:0;border-right:0;border-bottom:1px solid var(--line)}.scope-card:last-child{border-bottom:0}.scope-card h3{margin:22px 0 10px}.reels-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.shell{width:min(100% - 32px,1180px)}.topbar{height:72px}.brand{width:125px}.hero{padding:58px 0}.hero-mark{min-height:250px}.section,.reels-section{padding:76px 0}.section-head{display:block;margin-bottom:35px}.section-copy{margin-top:25px}.interior-strip{grid-template-columns:1fr}.interior-tile{min-height:115px}.reels-grid{gap:10px}.reel-meta{padding:12px;font-size:9px}.endnote{align-items:flex-start;flex-direction:column}}
+
+.healion-hero{border-top:1px solid var(--line);margin-top:30px}
+.healion-mark{filter:invert(1);max-height:300px;max-width:75%;object-fit:contain}
+.healion-quote{padding:85px 0;background:rgba(84,114,255,.09);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.healion-quote blockquote{max-width:950px;font:600 clamp(2.5rem,6vw,5.6rem)/1.02 var(--display);letter-spacing:-.07em;margin:28px 0}
+.healion-quote blockquote span{color:var(--blue)}
+.healion-quote p{color:var(--muted);font-size:14px}
+.healion-results{background:#1a2548}
+.healion-tagline{margin-top:16px;padding:45px clamp(24px,5vw,60px);border:1px solid var(--line);background:radial-gradient(ellipse at 80% 50%,rgba(84,114,255,.18),transparent 55%)}
+.healion-tagline strong{display:block;font:600 clamp(3rem,9vw,8rem)/.84 var(--display);letter-spacing:-.08em;margin:24px 0}
+.healion-tagline>span:last-child{font:11px var(--mono);letter-spacing:.16em;color:var(--muted)}
+
+
+.mwai-hero .hero-mark img{filter:none;width:90%;max-height:300px;object-fit:contain}
+.mwai-story{padding:90px 0;background:rgba(84,114,255,.08);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.mwai-story blockquote{font:600 clamp(2.4rem,6vw,5.2rem)/1.02 var(--display);letter-spacing:-.07em;max-width:980px;margin:26px 0}
+.mwai-story blockquote span{color:var(--gold)}
+.mwai-story p{color:var(--muted);max-width:700px;font-size:16px;line-height:1.8}
+.mwai-results{background:#573b67}
+.mwai-tagline{margin-top:16px;padding:45px clamp(24px,5vw,60px);border:1px solid var(--line);background:radial-gradient(ellipse at 80% 50%,rgba(232,189,114,.14),transparent 55%)}
+.mwai-tagline strong{display:block;font:600 clamp(2.8rem,8vw,7rem)/.9 var(--display);letter-spacing:-.08em;margin:24px 0}
+@media(max-width:850px){.mwai-story{padding:68px 0}}
+</style></head><body>
+<header class="shell topbar"><a class="brand" href="index.html" aria-label="Blue Bandana home"><img src="blue-bandana-branding-transparent.webp" alt="Blue Bandana Branding"></a><a class="back" href="portfolio.html">← All brands</a></header>
+<main>
+<section class="shell hero mwai-hero" id="mwai">
+<div><div class="eyebrow">03 / Selected work · Hospitality</div><h1>A taste of<br><span>the unexpected.</span></h1><p class="intro">An NRI founder, a fresh perspective on desserts, and a city ready to discover something new. We helped tell the story of MWAI Dessert Lounge—and the person bringing it to life.</p></div>
+<div class="hero-mark"><img src="Colour No background_20260811_131733_0000.png" alt="MWAI Dessert Lounge logo"><span class="hero-index">MWAI DESSERT LOUNGE / FOUNDER-LED STORY</span></div>
+</section>
+<section class="mwai-story"><div class="shell"><div class="eyebrow">The story behind the brand</div><blockquote>A new dessert culture for Rajkot, <span>told by the woman who brought it here.</span></blockquote><p>Born and brought up outside India, MWAI's founder returned with a different idea of what a dessert experience could be. She set out to establish a first-of-its-kind dessert lounge in Rajkot, serving desserts the city had never really experienced before. The most compelling way to introduce MWAI was to let people discover the story through its founder.</p></div></section>
+<section class="results mwai-results"><div class="shell result-grid"><div class="result-number">30%</div><div><div class="result-label">rise in sales from the very first month.</div><div class="result-note">First-month sales uplift · MWAI Dessert Lounge</div></div></div></section>
+<section class="section"><div class="shell"><div class="section-head"><div><div class="eyebrow">01 / What we did</div><h2>Make them<br>feel the story.</h2></div><p class="section-copy">We made the founder the voice of the brand—building curiosity around her journey, introducing an unfamiliar dessert experience and helping Rajkot understand what MWAI had to offer.</p></div>
+<div class="scope-grid">
+<article class="scope-card"><div class="scope-num">01 — FOUNDER</div><h3>Founder-led content</h3><p>Putting the founder at the centre of the communication and using her journey to build a human connection with the audience.</p></article>
+<article class="scope-card"><div class="scope-num">02 — STORYTELLING</div><h3>A first-of-its-kind story</h3><p>Storytelling around establishing a new kind of dessert lounge in Rajkot and introducing desserts the city had not encountered before.</p></article>
+<article class="scope-card"><div class="scope-num">03 — AWARENESS</div><h3>Brand & menu awareness</h3><p>Creating awareness of MWAI as a destination and helping people discover the menu, its desserts and the experience.</p></article>
+</div>
+<div class="mwai-tagline"><span class="eyebrow">Beyond the launch</span><strong>THE FOUNDER<br>BECAME A BRAND<br>OF HER OWN.</strong><p class="section-copy">The founder-led storytelling continued into personal branding, extending the impact beyond the business launch.</p></div>
+</div></section>
+<section class="section"><div class="shell"><div class="section-head"><div><div class="eyebrow">02 / The impact</div><h2>From first month<br>to city favourite.</h2></div><p class="section-copy">The launch created immediate commercial momentum, while the founder's personal brand and MWAI's reputation continued to grow.</p></div>
+<div class="scope-grid">
+<article class="scope-card"><div class="scope-num">01 — SALES</div><h3>30% first-month rise</h3><p>Sales increased by 30% from the very first month.</p></article>
+<article class="scope-card"><div class="scope-num">02 — PERSONAL BRAND</div><h3>Founder visibility</h3><p>Founder-led content laid the foundation for the personal branding work that followed.</p></article>
+<article class="scope-card"><div class="scope-num">03 — REPUTATION</div><h3>Top 5 in Rajkot</h3><p>MWAI is now ranked among the top five places to have desserts in Rajkot.</p></article>
+</div></div></section>
+<section class="reels-section"><div class="shell"><div class="section-head"><div><div class="eyebrow">03 / The story in motion</div><h2>Meet the story.<br><span style="color:var(--blue)">Taste the idea.</span></h2></div><p class="section-copy">Four pieces from the MWAI story. Open any Reel to watch the original on Instagram.</p></div>
+<div class="reels-grid">
+<a class="reel-card" href="https://www.instagram.com/p/DcD_jF0NCdD/" target="_blank" rel="noopener noreferrer" aria-label="Watch MWAI Reel 1 on Instagram"><div class="reel-cover"><div class="reel-embed"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DcD_jF0NCdD/" data-instgrm-version="14"></blockquote></div><div class="reel-fallback"><span class="reel-tag">MWAI / FOUNDER STORY</span><span class="play">▶</span><span class="reel-tag">REEL 01</span></div></div><div class="reel-meta"><span>Reel 01</span><span>↗</span></div></a>
+<a class="reel-card" href="https://www.instagram.com/p/DclhRgQt5N5/" target="_blank" rel="noopener noreferrer" aria-label="Watch MWAI Reel 2 on Instagram"><div class="reel-cover"><div class="reel-embed"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DclhRgQt5N5/" data-instgrm-version="14"></blockquote></div><div class="reel-fallback"><span class="reel-tag">MWAI / FOUNDER STORY</span><span class="play">▶</span><span class="reel-tag">REEL 02</span></div></div><div class="reel-meta"><span>Reel 02</span><span>↗</span></div></a>
+<a class="reel-card" href="https://www.instagram.com/p/DfM0SJBtrD_/" target="_blank" rel="noopener noreferrer" aria-label="Watch MWAI Reel 3 on Instagram"><div class="reel-cover"><div class="reel-embed"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DfM0SJBtrD_/" data-instgrm-version="14"></blockquote></div><div class="reel-fallback"><span class="reel-tag">MWAI / FOUNDER STORY</span><span class="play">▶</span><span class="reel-tag">REEL 03</span></div></div><div class="reel-meta"><span>Reel 03</span><span>↗</span></div></a>
+<a class="reel-card" href="https://www.instagram.com/p/Df1_tUKNNNt/" target="_blank" rel="noopener noreferrer" aria-label="Watch MWAI Reel 4 on Instagram"><div class="reel-cover"><div class="reel-embed"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/Df1_tUKNNNt/" data-instgrm-version="14"></blockquote></div><div class="reel-fallback"><span class="reel-tag">MWAI / FOUNDER STORY</span><span class="play">▶</span><span class="reel-tag">REEL 04</span></div></div><div class="reel-meta"><span>Reel 04</span><span>↗</span></div></a>
+</div></div></section>
+</main>
+<footer class="shell endnote"><p>Founder-led content · Brand storytelling · Menu awareness</p><a href="portfolio.html">← All selected work</a></footer>
+<script async src="https://www.instagram.com/embed.js"></script>
+</body></html>
