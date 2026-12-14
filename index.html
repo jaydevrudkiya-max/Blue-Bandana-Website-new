@@ -180,7 +180,7 @@
     .contact-form .button { justify-self: start; margin-top: 10px; cursor: pointer; }
     footer { background: #060b19; padding: 28px 0; color: #8d96ad; }
     .footer-inner { display: flex; justify-content: space-between; gap: 20px; align-items: center; }
-    .footer-brand { color: var(--paper); font: 600 14px var(--display); }
+    .footer-brand { display: inline-flex; align-items: center; }\n    .footer-brand img { display: block; width: 156px; height: auto; }\n    .footer-address { color: #aab2c5; font: 10px/1.8 var(--mono); letter-spacing: .06em; }
     .footer-meta { display: flex; gap: 24px; flex-wrap: wrap; font: 10px var(--mono); letter-spacing: .08em; text-transform: uppercase; }
     .reveal { opacity: 0; transform: translateY(22px); transition: opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1); }
     .reveal.visible { opacity: 1; transform: translateY(0); }
@@ -386,7 +386,7 @@
   </main>
 
   <footer>
-    <div class="shell footer-inner"><a class="footer-brand" href="#home">BLUE BANDANA®</a><div class="footer-meta"><span>Independent creative studio</span><span>Rajkot, Gujarat, India</span><span>© <span id="year"></span></span></div></div>
+    <div class="shell footer-inner"><a class="footer-brand" href="#home" aria-label="Blue Bandana Branding home"><img src="blue-bandana-branding-transparent.webp" width="251" height="135" alt="Blue Bandana Branding"></a><div class="footer-meta"><span>Independent creative studio</span><span class="footer-address">9-A Navalngar, Opp. Jainalay<br>Shreenathji Society 1-A<br>Rajkot - 360004</span><span>© <span id="year"></span></span></div></div>
   </footer>
 
   <script>
