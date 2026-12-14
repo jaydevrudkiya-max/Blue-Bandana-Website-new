@@ -60,7 +60,7 @@
     .nav-cta:hover { background: var(--paper); color: var(--ink) !important; }
     .menu-toggle { display: none; border: 1px solid var(--line); background: transparent; color: var(--paper); width: 44px; height: 44px; border-radius: 50%; cursor: pointer; }
     .hero { min-height: min(900px, 100svh); display: flex; align-items: center; position: relative; overflow: hidden; padding-top: 110px; background: radial-gradient(ellipse at 78% 48%, rgba(49,85,245,.23), transparent 38%), var(--ink); }
-    .hero::after { content: 'BB'; position: absolute; right: -2vw; bottom: -19vw; font: 700 clamp(22rem, 55vw, 62rem)/.8 var(--display); letter-spacing: -.13em; color: rgba(255,255,255,.025); pointer-events: none; }
+    .hero::after { content: ''; position: absolute; z-index: 0; right: -4vw; bottom: -8vw; width: min(66vw, 920px); height: min(48vw, 650px); background: url('blue-bandana-branding-transparent.webp') center / contain no-repeat; opacity: .055; filter: grayscale(1); pointer-events: none; }
     .hero-grid { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0,1.2fr) minmax(250px,.8fr); align-items: center; gap: 5vw; width: 100%; padding-block: 90px 120px; }
     .hero-copy { max-width: 850px; }
     .hero-kicker { margin-bottom: 34px; }
@@ -166,6 +166,7 @@
       .nav-links a { font: 500 28px var(--display); color: var(--paper); }
       .nav-cta { font-size: 18px !important; }
       .hero { min-height: auto; }
+      .hero::after { width: 100vw; height: 72vw; right: -20vw; bottom: 12vw; opacity: .045; }
       .hero-grid { grid-template-columns: 1fr; padding-block: 75px 110px; }
       .hero h1 { font-size: clamp(4rem, 17vw, 7rem); }
       .hero-bottom { display: block; margin-top: 30px; }
